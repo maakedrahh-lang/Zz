@@ -1,0 +1,64 @@
+#include <iostream>
+using namespace std;
+
+class Book
+{
+private:
+    string title;
+    string author;
+    int pages;
+
+public:
+        
+    void value (string t , string a , int p)
+    {
+        title = t;
+        author = a;
+        pages = p;
+        
+    }
+    
+   void display()
+    {
+        cout << "Title : " << title << endl;
+        cout << "Author: " << author << endl;
+        cout << "Pages : " << pages << endl;
+    }
+};
+
+  
+class Novel : public Book
+{
+private:
+    string genre;
+    int year;
+
+public:
+
+    void show (string g , int y)
+    {
+             genre  = g;
+             year = y;
+               
+    }
+   
+    void print()
+    {
+        
+        cout << "Genre    : " << genre << endl;
+        cout << "Year     : " << year << endl;
+    }
+};
+
+int main()
+{
+    Novel n;
+
+    n.value("Lord of the Flies","Azhar",120);
+    n.show ("story", 2024);
+
+    n.display();
+    n.print();
+
+    return 0;
+}
